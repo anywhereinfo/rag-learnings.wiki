@@ -1,11 +1,3 @@
-Here is the content formatted as a Wiki page. You can copy and paste this directly into your **Home.md** or a new page called **Skills-Roadmap**.
-
-Every item is formatted as a `[[Wiki Link]]`, so you can click any of them later to create that specific sub-page.
-
----
-
-# [[RAG Mastery Skills Roadmap]]
-
 ## [[Core RAG & AI Concepts]]
 
 * [[RAG Architecture Components]]
