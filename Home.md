@@ -1,5 +1,6 @@
 ## [[Core RAG & AI Concepts]]
 
+* [[Prompts]]
 * [[RAG Architecture Components]]
 * [[RAG Failure Mode Analysis]]
 * [[Embeddings and Dimensionality]]
