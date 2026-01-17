@@ -1,6 +1,7 @@
 ## [[Core RAG & AI Concepts]]
 
 * [[Prompts]]
+* [[Multiphase Retrieval]]
 * [[RAG Architecture Components]]
 * [[RAG Failure Mode Analysis]]
 * [[Embeddings and Dimensionality]]
