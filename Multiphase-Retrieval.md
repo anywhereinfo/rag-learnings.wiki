@@ -1,10 +1,35 @@
+```md
 # Retrieval Pipeline Strategies in Production-Grade RAG Systems
 
 ## Executive Summary
 Serious production RAG systems treat retrieval as a multi-stage evidence selection pipeline, not a single vector search. Each phase optimizes a different objective (recall, precision, coverage, reasoning quality) and therefore uses different algorithms. Collapsing these phases leads to predictable failures: missed evidence, redundancy, brittle answers, and uncontrolled cost.
 
 ## Canonical Pipeline
-User Query → Phase 0: Query Conditioning → Phase 1: Broad Recall Retrieval → Phase 2: Precision Re-ranking → Phase 3: Evidence Shaping (Extractive Compression) → Phase 4: Context Assembly → LLM Inference
+- User Query
+  - Phase 0: Query Conditioning
+    - Query rewriting
+    - Query decomposition
+    - Multi-query expansion
+    - Entity and concept normalization
+  - Phase 1: Broad Recall Retrieval
+    - Dense retrieval (ANN)
+    - Sparse retrieval (lexical)
+    - Hybrid retrieval
+    - Hierarchical retrieval
+  - Phase 2: Precision Re-ranking
+    - Cross-encoder ranking
+    - LLM-based relevance scoring
+    - Learning-to-rank models
+  - Phase 3: Evidence Shaping (Extractive Compression)
+    - Sliding-window merge
+    - Span scoring
+    - Coverage-constrained selection
+    - Structure-aware extraction
+  - Phase 4: Context Assembly
+    - Ordering heuristics
+    - Token budget optimization
+    - Provenance tagging
+- LLM Inference
 
 ## Phase 0 — Query Conditioning (Recall Amplification)
 Objective: Improve recall without making relevance decisions.
@@ -67,7 +92,6 @@ Algorithms and Heuristics:
 - Treating retrieval as a prompt-engineering problem.
 
 ## Evaluation Alignment
-Phase-to-metric mapping:
 - Recall: Recall@K.
 - Re-ranking: MRR, NDCG.
 - Compression: Coverage, faithfulness.
@@ -75,3 +99,4 @@ Phase-to-metric mapping:
 
 ## One-Sentence Architectural Summary
 Production RAG systems treat retrieval as a multi-stage evidence selection pipeline, where recall, precision, and reasoning constraints are optimized independently and composed deliberately.
+```
